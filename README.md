@@ -1,0 +1,1 @@
+Dự án này áp dụng Trí tuệ Nhân tạo (AI) như một trợ lý ảo đắc lực, giúp tối ưu hóa quy trình học tập. Cụ thể, AI được sử dụng để cá nhân hóa lộ trình nghiên cứu, hỗ trợ giải quyết các vấn đề lập trình phức tạp và tự động hóa việc thiết kế tài liệu trực quan, giúp nâng cao hiệu suất và chất lượng sản phẩm thực hành.
